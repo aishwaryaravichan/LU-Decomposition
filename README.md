@@ -8,9 +8,9 @@ To write a program to find the LU Decomposition of a matrix.
 2. Anaconda – Python 3.7 Installation / Moodle-Code Runner
 
 ## Algorithm
-1. Start the program and import the NumPy and SciPy libraries.
+1.Start the program and import the NumPy and SciPy libraries.
 
-2. Read the given matrix A.
+2.Read the given matrix A.
    
 3.Perform LU decomposition to obtain the lower triangular matrix L and upper triangular matrix U. 
 
