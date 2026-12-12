@@ -9,8 +9,11 @@ To write a program to find the LU Decomposition of a matrix.
 
 ## Algorithm
 1. Start the program and import the NumPy and SciPy libraries.
+
 2. Read the given matrix A.
+   
 3.Perform LU decomposition to obtain the lower triangular matrix L and upper triangular matrix U. 
+
 4.Display the L and U matrices and stop the program.
 
 ## Program:
